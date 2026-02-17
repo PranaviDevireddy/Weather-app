@@ -1,0 +1,29 @@
+.wholepage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 150px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.input{
+    display: flex;
+    gap: 8px;
+    width: 100%;           
+}
+
+.input input{
+    flex: 1;              
+}
+
+.data{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: antiquewhite;
+    width: 100%;           /* same width as input */
+    margin-top: 10px;
+}
+
+ let api = "PkR2EWMjiKONXRg03rYZZSUsxET6SMUl"
